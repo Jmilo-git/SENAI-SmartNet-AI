@@ -1,4 +1,5 @@
 # SENAI-SmartNet-AI
+<<<<<<< HEAD
 # SENAI SmartNet AI
 
 **Sistema de Gerenciamento Adaptativo de Banda de Rede**
@@ -70,3 +71,11 @@ A distribuição considera prioridades e demandas estimadas.
 Durante as aulas, ambientes com prioridade alta recebem maior peso na distribuição. Durante o intervalo, a demanda estimada é reduzida para simular uma menor utilização da rede.
 
 O sistema também considera
+=======
+
+para iniciar a API deve se digitar no terminal o código
+Na pasta backend com o venv ativo:
+#uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+Na pasta frontend com o venv ativo:
+#c
+>>>>>>> 70d39544a7a4a5e40d7b403984cd194da408d817
