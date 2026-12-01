@@ -42,14 +42,6 @@ def listar_salas():
     return rooms
 
 
-
-
-@app.get("/optimize")
-def otimizar_rede(
-    period: Literal["aula", "intervalo"] = "aula"
-):
-    return optimize_bandwidth(rooms, period)
-
 @app.post("/optimize")
 def otimizar_rede(
     rooms_input: list[Room],
