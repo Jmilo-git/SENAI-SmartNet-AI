@@ -1,6 +1,5 @@
-# SENAI-SmartNet-AI
+# SENAI-SmartNet-A
 <<<<<<< HEAD
-# SENAI SmartNet AI
 
 **Sistema de Gerenciamento Adaptativo de Banda de Rede**
 
