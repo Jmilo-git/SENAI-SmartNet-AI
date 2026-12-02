@@ -1,5 +1,4 @@
 # SENAI-SmartNet-A
-<<<<<<< HEAD
 
 **Sistema de Gerenciamento Adaptativo de Banda de Rede**
 
@@ -76,5 +75,4 @@ para iniciar a API deve se digitar no terminal o código
 Na pasta backend com o venv ativo:
 #uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 Na pasta frontend com o venv ativo:
-#c
->>>>>>> 70d39544a7a4a5e40d7b403984cd194da408d817
+#python -m http.server 5500 --bind 0.0.0.0
